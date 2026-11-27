@@ -1,0 +1,98 @@
+{
+    "company": "Mahindra & Mahindra",
+    "quarter": "Q2 FY27",
+    "call_date": "November 05, 2026",
+    "tldr": [
+        "Consolidated Q2 FY27 revenue reached ₹57,553 crores, up 25% year-over-year, with Profit After Tax (PAT) at ₹4,588 crores, also up 25% year-over-year.",
+        "Auto sector performance was up 55%, driven by strong SUV demand and PLI schemes, while the Farm Equipment sector was down 9% due to monsoon deficits and inflation.",
+        "Management reaffirmed long-term targets, including scaling auto business revenue to 8X this decade and expanding capacity to 82,000 by the end of the current year.",
+        "Strategic exits of international farm subsidiaries (Sampo, Erkunt Foundry, and the final stages of Mitsubishi Mahindra Ag Machinery) are set to improve consolidated farm segment margins."
+    ],
+    "management_commentary": [
+        "The overarching keyword for the quarter was \"resilience,\" as the period faced headwinds including commodity inflation, geopolitical issues, and monsoon deficits, offset by pricing, hedging, product mix, and capacity increases.",
+        "The Auto business is currently at 4X its F20 revenue (₹29,000 crores) and on track for an 8X multiple this decade.",
+        "International restructuring of three farm companies (Sampo, Erkunt Foundry, and Mitsubishi Mahindra Ag Machinery) removes performance drains.",
+        "Electric vehicles passed an inflection point, driven by permanent, measurable savings of ₹1.5 lakh to ₹2 lakh per year."
+    ],
+    "guidance": [
+        "End of Current Year Capacity Target: 82",
+        "Next Year Capacity Target: 92",
+        "F31 Capacity Target (New Plant Upstream): 132",
+        "Full-Year Tractor Industry Outlook: Revised downward from \"+5%\" to \"flattish\".",
+        "SUVs Outlook: Mid to high teens (maintained).",
+        "LCVs Industry Outlook: Increased slightly to double digit."
+    ],
+    "segment_performance": [
+        {
+            "segment": "Auto Sector",
+            "notes": "Up 55% driven by strong SUV demand and PLI schemes, offset by commodity inflation. Implemented a 5% price increase. Current capacity stands at 64.5."
+        },
+        {
+            "segment": "Farm Equipment Sector",
+            "notes": "Down 9%, impacted by monsoon deficits, international demand softness, and inflation. Implemented a 4% price increase."
+        },
+        {
+            "segment": "Growth Gems",
+            "notes": "Up 3X year-over-year. Logistics turned around to profitability, Accelo up 70% aided by steel prices, and Mahindra Finance PAT up 61%."
+        },
+        {
+            "segment": "Tech Mahindra",
+            "notes": "On track with its outlined plan, driving growth with profits up 33%, large deal wins, strong pipeline, and accelerated AI adoption."
+        }
+    ],
+    "key_metrics": [
+        {
+            "metric": "Revenue",
+            "value": "₹57,553 crores",
+            "context": "Q2 FY27, up 25% year-over-year."
+        },
+        {
+            "metric": "Profit After Tax (PAT)",
+            "value": "₹4,588 crores",
+            "context": "Q2 FY27, up 25% year-over-year."
+        },
+        {
+            "metric": "Return on Equity (RoE)",
+            "value": "21%",
+            "context": "Target remains 18%."
+        },
+        {
+            "metric": "CAGR (EPS)",
+            "value": "34%",
+            "context": "Over a 3-year period."
+        },
+        {
+            "metric": "EPS Growth Target",
+            "value": "15% to 20%",
+            "context": "Commitment."
+        }
+    ],
+    "notable_qa": [
+        {
+            "question": "Inquired about demand behavior, powertrain shifts (diesel, petrol, EVs, CNG), and larger vs. smaller SUVs following the GST cut, alongside festive outperformance.",
+            "answer": "The GST drop was a major enabler. Demand remained robust for greater-than-4-meter larger SUVs, Thars, and Boleros, with a definitive shift from petrol to CNG and EVs.",
+            "asked_by": "Kapil (Nomura)"
+        },
+        {
+            "question": "Asked about bottlenecks, capacity expansions, and avoiding yearly shortages.",
+            "answer": "Acknowledged scaling from 17k to 66k (closing at 82k). Addressed the 1,500–2,000 acre land acquisition in Nagpur to double capacity and build a supplier park.",
+            "asked_by": "Kapil"
+        },
+        {
+            "question": "What is the PLI incentive for the quarter?",
+            "answer": "Around ₹1,000 crores booked.",
+            "asked_by": "Binay"
+        }
+    ],
+    "risks": [
+        "Commodity price volatility specifically steel, base metals, rubber, and precious metals.",
+        "Currency fluctuations and oil price volatility.",
+        "Geopolitical issues, monsoon deficits, and international demand softness affecting the Farm sector.",
+        "Supply chain constraints and manufacturing capacity bottlenecks."
+    ],
+    "nse_symbol": "M&M",
+    "scrip_code": "500520",
+    "source": "NSE",
+    "source_url": "https://nsearchives.nseindia.in/corporate/AmitDodani_11112026185839_Intimation_Transcript_Q2F27_Earningscall_05112026.pdf",
+    "fingerprint": "dc23b4bb073fd407d11b6449983639b60380f1669b1a5f8e5fce7ba4d472e29f"
+}

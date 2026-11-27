@@ -1,0 +1,168 @@
+{
+    "company": "Tata Consultancy Services",
+    "quarter": null,
+    "call_date": null,
+    "tldr": [
+        "Quarterly revenue reached ₹73,188 crore ($7,642 million), representing constant currency growth of 0.5% sequentially and 2.8% year-on-year.",
+        "Operating margins remained stable sequentially at 24%, while net margins stood at 19%.",
+        "Total Contract Value (TCV) for the quarter was US$9.6 billion, excluding the Porsche and Best Buy deals.",
+        "Annualized AI revenue reached $3.1 billion, crossing 10% of overall revenue."
+    ],
+    "management_commentary": [
+        "Capital allocation policy remains unchanged, committed to returning substantial free cash flows to shareholders while judiciously investing in long-term growth.",
+        "Prioritized investments in strategic partnerships, M&A-related initiatives, hiring niche talent, maintaining a higher bench, and increasing subcontractor hiring to meet near-term skills and delivery requirements.",
+        "Management continues to prioritize investments for growth in the near term over immediate margin maximization.",
+        "Management notes that while AI creates deflation due to productivity benefits, industries are using AI for modernization, creating vendor consolidation opportunities and new revenue streams."
+    ],
+    "guidance": [
+        "TCS does not provide any specific revenue or earnings guidance.",
+        "Long-term margin aspiration remains 26% to 28%."
+    ],
+    "segment_performance": [
+        {
+            "segment": "United Kingdom",
+            "notes": "Led international markets with 3.5% sequential constant currency growth."
+        },
+        {
+            "segment": "North America",
+            "notes": "Grew 0.4% sequentially in constant currency."
+        },
+        {
+            "segment": "Continental Europe",
+            "notes": "Grew 0.4% sequentially in constant currency."
+        },
+        {
+            "segment": "BFSI",
+            "notes": "Grew 2.5% sequentially in constant currency; strongest large vertical and largest contributor to growth."
+        },
+        {
+            "segment": "Manufacturing",
+            "notes": "Grew 3.1% sequentially in constant currency."
+        },
+        {
+            "segment": "Technology and Services",
+            "notes": "Grew 3.1% sequentially in constant currency."
+        },
+        {
+            "segment": "Consumer Business",
+            "notes": "Showed an improvement compared to the previous quarter, though sequential decline was 0.7%."
+        },
+        {
+            "segment": "Energy, Resources and Utilities",
+            "notes": "Showed an improvement compared to the previous quarter, though sequential decline was 0.5%."
+        },
+        {
+            "segment": "India Market",
+            "notes": "Revenue grew 6% year-on-year in some metrics, but declined by about 10% due to deal deferrals."
+        }
+    ],
+    "key_metrics": [
+        {
+            "metric": "Revenue (Quarterly)",
+            "value": "₹73,188 crore",
+            "context": "Growth of 1.3% sequentially and 11.2% year-on-year."
+        },
+        {
+            "metric": "Revenue in USD",
+            "value": "$7,642 million",
+            "context": "Growth of 20 basis points sequentially and 2.4% year-on-year."
+        },
+        {
+            "metric": "Constant Currency Growth",
+            "value": "0.5% QoQ / 2.8% YoY",
+            "context": "Sequential and year-on-year constant currency growth rates."
+        },
+        {
+            "metric": "Operating Margins",
+            "value": "24%",
+            "context": "Remained stable sequentially."
+        },
+        {
+            "metric": "Net Margins",
+            "value": "19%",
+            "context": "Reported for the quarter."
+        },
+        {
+            "metric": "Days Sales Outstanding (DSO)",
+            "value": "74 days",
+            "context": "Constant sequentially in dollar terms."
+        },
+        {
+            "metric": "Cash Conversion",
+            "value": "102.2%",
+            "context": "Of net income."
+        },
+        {
+            "metric": "Funds Invested",
+            "value": "$5.98 billion",
+            "context": "At the end of the period."
+        },
+        {
+            "metric": "Total Contract Value (TCV)",
+            "value": "US$9.6 billion",
+            "context": "Excluding the Porsche and Best Buy deals."
+        },
+        {
+            "metric": "AI Revenue",
+            "value": "$3.1 billion",
+            "context": "Annualized revenue, crossing 10% of overall revenue."
+        },
+        {
+            "metric": "Total Workforce",
+            "value": "598,056 associates",
+            "context": "Total headcount."
+        },
+        {
+            "metric": "LTM Attrition (IT Services)",
+            "value": "13.3%",
+            "context": "Reduced by 30 basis points sequentially."
+        },
+        {
+            "metric": "Learning Hours",
+            "value": "17.1 million hours",
+            "context": "Saw a 17% QoQ increase."
+        }
+    ],
+    "notable_qa": [
+        {
+            "question": "Asked about organic margin guidance for 4Q, employee cost declines, and offshoring.",
+            "answer": "Pluses, minuses, and macro factors impact seasonality; overall, management will balance investments and work on inching margins higher. Employee costs reflect workforce/location mix and lower performance-linked bonus outlays due to targets.",
+            "asked_by": "Sandeep Shah (Morgan Stanley)"
+        },
+        {
+            "question": "Asked about AI gross margin accretion, bench capacity drivers, and data center revenue timelines.",
+            "answer": "$3.1 billion AI revenues are at a much higher margin than company average. Data center revenues take 18–24 months post-contract. Bench creation reflects incoming demand for new-age skills.",
+            "asked_by": "Gaurav Rateria (Morgan Stanley)"
+        },
+        {
+            "question": "Asked about North America growth lags, ERU/Consumer vertical outlook, and margin recovery timelines.",
+            "answer": "North America discussions and TCV look good; recovery expected soon. Consumer business and ERU expected to recover in the medium term. Margins reflect growth prioritizations and upcoming investments.",
+            "asked_by": "Dipesh Mehta (Emkay Global)"
+        },
+        {
+            "question": "Asked about the strategic intent of large deals (Best Buy, MHP) regarding AI productivity versus margin dilution, and rising delivery/consultant costs.",
+            "answer": "Large deals (like MHP/Porsche) are about organizational transformation to become 'AI-first,' not just productivity. Rising delivery costs are upfront investments for future growth and partnerships, with traditional levers like subcontractor optimization and productivity/utilization on the radar.",
+            "asked_by": "Rishi Jhunjhunwala (IIFL Institutional Equities)"
+        },
+        {
+            "question": "Asked about employee additions running ahead of revenue growth and whether the 26%-28% margin band should be revised.",
+            "answer": "Hiring captures upcoming demand for next-gen skills. The 26%–28% margin band remains the guiding beacon and long-term aspiration.",
+            "asked_by": "Kumar Rakesh (BNP Paribas)"
+        }
+    ],
+    "risks": [
+        "The macro environment remains selective and uneven, with discretionary programs under scrutiny.",
+        "Consumer business retail and products remain sensitive to inflation, energy costs, and selective consumer spending.",
+        "Continued pressure noted in the telecom vertical within Communications and Media.",
+        "Project deferrals in the India regional market caused a temporary revenue decrease.",
+        "Productivity benefits from AI introduce deflationary impacts, alongside client focus on cost discipline and managing AI token costs.",
+        "Visa fee hikes impact costs partially alongside general skill mismatches.",
+        "MHP acquisition-related dilution is expected to impact margins by about 50 basis points in H2.",
+        "Seasonal Q3 furloughs and continued ecosystem/growth investments act as second-half headwinds."
+    ],
+    "nse_symbol": "TCS",
+    "scrip_code": "532540",
+    "source": "NSE",
+    "source_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_14102026155941_SEInt14102026_signed.pdf",
+    "fingerprint": "f11495b5f75ba7ca940489a88b2c94aabe58efed49dea96c9ef4394153566e9b"
+}

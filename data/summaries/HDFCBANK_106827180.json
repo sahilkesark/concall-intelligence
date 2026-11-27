@@ -1,0 +1,127 @@
+{
+    "company": "HDFC Bank",
+    "quarter": "Q2 FY27",
+    "call_date": "October 17, 2026",
+    "tldr": [
+        "Quarterly Profit After Tax (PAT) reached Rs 19.5 billion, reflecting approximately 12.7% growth when excluding trading gains.",
+        "Net Interest Margin (NIM) declined to 3.32, which management views as the bottom of the cycle with an upward trajectory expected from Q3 onwards.",
+        "Gross Non-Performing Assets (GNPA) improved to 1.11%, standing 13 basis points lower year-on-year with credit costs at 44 basis points.",
+        "Leadership transition underway as Anup Bagchi takes over as MD & CEO, succeeding Sashidhar Jagdishan.",
+        "Retail and MSME momentum remained strong with retail book growth at 12% and Business Banking up 28% year-on-year."
+    ],
+    "management_commentary": [
+        "Anup Bagchi takes over as the new leader of the group, succeeding Sashidhar Jagdishan who completed a 6-year tenure.",
+        "The quarter experienced extraordinary outflows in certain large deposits which masked underlying retail deposit momentum.",
+        "Implementation of unified daily operating rigor across frontline, credit, operations, and service verticals from May 2026 onwards.",
+        "Management stated a preference to operate with an LCR between 110% and 120%, with the current LCR at approximately 113%.",
+        "Kaizad Bharucha requested early retirement effective end of December."
+    ],
+    "guidance": [
+        "NIMs are positioned for a reversal entering the upward rate cycle, with Q2 viewed as the bottom for margins and an upward trajectory expected from Q3 onwards.",
+        "Anup and his team will unveil strategic updates regarding core liability momentum, balance sheet adjustments, and the LCR glide path in about a month."
+    ],
+    "segment_performance": [
+        {
+            "segment": "MSME and Mid-Market Business",
+            "notes": "September 2026 EOP loan growth grew 23.5% year-on-year and Business Banking grew 28% year-on-year. ECLGS 5.0 disbursals reached Rs 41,000 crores."
+        },
+        {
+            "segment": "Retail & Business Banking",
+            "notes": "Retail book grew year-on-year to 12%. Retail disbursements crossed Rs 90,000 crores during Q2 FY27."
+        },
+        {
+            "segment": "Corporate Banking",
+            "notes": "Grew 2.8% sequentially in the quarter and 16.4% to 17% year-on-year with a balanced approach across working capital, term, and project finance."
+        },
+        {
+            "segment": "Agriculture (Agri) Portfolio",
+            "notes": "Book growth moderated to single-digit growth. Gross NPA on agri remained largely constant with no signs of deterioration."
+        }
+    ],
+    "key_metrics": [
+        {
+            "metric": "Quarterly Profit After Tax (PAT)",
+            "value": "Rs 19.5 billion",
+            "context": "Reflects approximately 12.7% growth when excluding trading gains."
+        },
+        {
+            "metric": "Return on Assets (ROA)",
+            "value": "1.8%",
+            "context": "Stated to be within the bank's long-term historical range."
+        },
+        {
+            "metric": "Gross Non-Performing Assets (GNPA)",
+            "value": "1.11%",
+            "context": "13 basis points lower year-on-year."
+        },
+        {
+            "metric": "Credit costs",
+            "value": "44 basis points",
+            "context": "Reported for the quarter."
+        },
+        {
+            "metric": "Risk weights to total assets",
+            "value": "69%",
+            "context": "Reported for the balance sheet."
+        },
+        {
+            "metric": "Total Deposits Growth",
+            "value": "18.8% year-on-year",
+            "context": "Reported basis, includes a 4 percentage point lift from the special FCNR(B) window."
+        },
+        {
+            "metric": "Total AUM Growth",
+            "value": "15.3% year-on-year",
+            "context": "Includes a 1.9% impact of FCNR(B) leverage."
+        },
+        {
+            "metric": "CASA Growth",
+            "value": "10.8% year-on-year",
+            "context": "Retail CASA growth was 11.2% year-on-year."
+        },
+        {
+            "metric": "Net Interest Margin (NIM)",
+            "value": "3.32",
+            "context": "Declined during the quarter, viewed as the bottom of the cycle."
+        },
+        {
+            "metric": "Cost of Funds",
+            "value": "4.4%",
+            "context": "Remained flat quarter-to-quarter."
+        },
+        {
+            "metric": "Liquidity Coverage Ratio (LCR)",
+            "value": "113%",
+            "context": "Current level, with management preference between 110% and 120%."
+        }
+    ],
+    "notable_qa": [
+        {
+            "question": "When will the proportion of retail deposits inch up after coming off over recent quarters?",
+            "answer": "Distribution network maturation, one-click product/service delivery journeys, and bundling will have a massive structural impact. Extraordinary outflows in specific non-retail/legacy segments masked core momentum.",
+            "asked_by": "Mahrukh Adajania"
+        },
+        {
+            "question": "What is driving NIMs down to 3.32 despite corporate book growth not being as substantial sequentially as peers?",
+            "answer": "Cost of funds is flat at 4.4%. The absolute interest expense increase is driven by the mix of deposits where time deposits outweighed back-book repricing.",
+            "asked_by": "Kunal Shah"
+        },
+        {
+            "question": "How are FCNR funds being deployed, how much to retire wholesale borrowings, and incremental lending yields?",
+            "answer": "Deployed immediately for PSL/ANBC comparison benefits; sources and uses matched overall within the Rs 1.57 lakh crore deposit and Rs 1.58 lakh crore loan growth for the quarter.",
+            "asked_by": "Rikin Shah"
+        }
+    ],
+    "risks": [
+        "Macroeconomic and weather risks such as shortfall and uneven distribution of monsoons posing potential variance in agricultural output.",
+        "Periodic extraordinary outflows in large deposits masking core retail momentum.",
+        "Structural shift in household savings behavior reducing incremental accretion to low-cost CASA across the industry.",
+        "Draft insurance policy proposing a cut-down in commission rates with a potential high impact on bancassurance income.",
+        "Widening shortfall on the Small and Marginal Farmers (SMF) side of Priority Sector Lending."
+    ],
+    "nse_symbol": "HDFCBANK",
+    "scrip_code": "500180",
+    "source": "NSE",
+    "source_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_23102026224657_SEintimationTranscriptofearningscall17oct2026.pdf",
+    "fingerprint": "0ca2ab94bf5d91aae76120311f0669a381073fc20ac5f5efe2debf4dd27f3ebf"
+}

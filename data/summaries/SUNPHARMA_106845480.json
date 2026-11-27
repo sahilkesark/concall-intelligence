@@ -1,0 +1,124 @@
+{
+    "company": "Sun Pharmaceutical Industries",
+    "quarter": "Q2 FY27",
+    "call_date": "October 30, 2026",
+    "tldr": [
+        "Q2 FY27 sales reached INR 1,61,000 million with an 11.8% growth rate, and EBITDA was recorded at INR 47,439 million.",
+        "India business sales grew 17.3% to INR 55,523 million, maintaining the number 1 market rank with an 8.6% market share.",
+        "US business sales declined by 8.2% to USD 455 million, primarily driven by lenalidomide erosion.",
+        "Management confirmed that the Organon acquisition is on track to close in Q4 of FY27 and maintained high single-digit top-line growth guidance for FY27."
+    ],
+    "management_commentary": [
+        "Organon acquisition regulatory approvals are secured in the majority of regions and the transaction is on track to close in Q4 of FY27 (early 2027).",
+        "A soft launch for Ilumya for psoriatic arthritis is planned for November, followed by a full launch in subsequent months.",
+        "Acquisition-related costs for Organon will continue until day 1 and will peak when the transaction closes in Q4 of FY27.",
+        "Management maintained the initial high single-digit top-line growth guidance for FY27 despite first-half double-digit growth."
+    ],
+    "guidance": [
+        "FY27 Top-Line Growth Guidance: High single digit.",
+        "R&D Spend Guidance: Expected to hit 6% to 7% for the full year, driven by a ramp-up in the second half of the year."
+    ],
+    "segment_performance": [
+        {
+            "segment": "Global Innovative Medicines",
+            "notes": "Q2 FY27 sales reached USD 356 million, up 6.9%, representing 21.1% of Sun's sales. Growth driven by Ilumya (ex-US), Cequa, and Odomzo, though a slowdown was noted in the US Ilumya business."
+        },
+        {
+            "segment": "India Business (Formulations)",
+            "notes": "Q2 FY27 sales reached INR 55,523 million, up 17.3%, representing 34.5% of total consolidated sales. Volume growth was 6.7% with 15 new products launched."
+        },
+        {
+            "segment": "US Business",
+            "notes": "Q2 FY27 sales reached USD 455 million, declining by 8.2% due to lenalidomide erosion, but grew 6.5% quarter-over-quarter. 5 generic products were launched."
+        },
+        {
+            "segment": "Emerging Markets",
+            "notes": "Formulation revenue reached USD 350 million for Q2, up 7.6% over Q2 last year, with an underlying constant currency growth of 7.4%."
+        },
+        {
+            "segment": "Rest of the World",
+            "notes": "Formulation revenue reached USD 241 million for Q2, representing approximately 14.3% of consolidated revenue."
+        }
+    ],
+    "key_metrics": [
+        {
+            "metric": "Q2 FY27 Sales",
+            "value": "INR 1,61,000 million",
+            "context": "11.8% growth vs. Q2 FY26"
+        },
+        {
+            "metric": "Q2 FY27 Gross Margin",
+            "value": "80.8%",
+            "context": "Higher than the same period last year due to product mix and currency tailwinds"
+        },
+        {
+            "metric": "Q2 FY27 EBITDA",
+            "value": "INR 47,439 million",
+            "context": "4.8% increase over Q2 FY26"
+        },
+        {
+            "metric": "Q2 FY27 EBITDA Margin",
+            "value": "29.3%",
+            "context": "Lower year-on-year due to prior year lenalidomide benefits"
+        },
+        {
+            "metric": "Q2 FY27 Net Profit (Reported PAT)",
+            "value": "INR 19,885 million",
+            "context": "Reported net profit for the quarter"
+        },
+        {
+            "metric": "Q2 FY27 Adjusted Net Profit",
+            "value": "INR 31,620 million",
+            "context": "Adjusted net profit for the quarter"
+        },
+        {
+            "metric": "Consolidated Net Cash",
+            "value": "USD 3.3 billion",
+            "context": "As of Q2 FY27"
+        },
+        {
+            "metric": "H1 FY27 Sales",
+            "value": "INR 3,12,836 million",
+            "context": "11% growth over H1 FY26"
+        },
+        {
+            "metric": "Consolidated R&D Investments (Q2 FY27)",
+            "value": "INR 7,784 million",
+            "context": "4.8% of sales, with innovative R&D spend share at 32.4%"
+        }
+    ],
+    "notable_qa": [
+        {
+            "question": "Asked about the US slowdown for Ilumya, recovery timelines, psoriatic arthritis sales force model, launch expenses, and FY27 top-line guidance.",
+            "answer": "Management stated recovery is expected over the next few quarters, psoriatic arthritis expenses are built into the existing budget, and reaffirmed high single-digit guidance.",
+            "asked_by": "Dr. Kunal Dhamesha (Macquarie Capital)"
+        },
+        {
+            "question": "Inquired about meaningful contributions from Leqselvi and Unloxcyt, whether psoriatic arthritis adoption for Ilumya would be faster, and full-year R&D guidance.",
+            "answer": "Management noted recent data releases have been well-received, NCCN guideline updates are accelerating clinician confidence, and full-year R&D is guided to 6% to 7%.",
+            "asked_by": "Neha Manpuria (Bank of America)"
+        },
+        {
+            "question": "Asked about expansion into cardiology via the new PCSK9 inhibitor, marketing spend, global launch scope, and semaglutide strategies.",
+            "answer": "Emerging market field forces will promote the PCSK9 inhibitor ex-US and ex-China; semaglutide is commercializing in South Africa, Brazil, and India.",
+            "asked_by": "Damayanti Kerai (HSBC)"
+        },
+        {
+            "question": "Inquired if additional exceptional expenses related to the Organon acquisition will appear in coming quarters.",
+            "answer": "Acquisition-related costs will continue until day 1 and will be fully estimated when the transaction closes in Q4 FY27.",
+            "asked_by": "Juhi Kumari (Narnolia Financial Services)"
+        }
+    ],
+    "risks": [
+        "Lenalidomide erosion impacting US and overall year-on-year EBITDA comparisons.",
+        "Slower growth in the US Ilumya business during the quarter due to a mix of factors and execution issues.",
+        "Clinical trials and R&D execution risk due to the timing of starts and subject recruitment.",
+        "Regulatory and manufacturing risk involving a voluntary cessation of manufacturing and recall of 11 ophthalmic products at the Assam plant.",
+        "Country-by-country pricing and reimbursement approval delays ranging from 6 to 12 months post-EMA approval in Europe."
+    ],
+    "nse_symbol": "SUNPHARMA",
+    "scrip_code": "524715",
+    "source": "NSE",
+    "source_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA456_04112026191520_IntimationSE20261104EarningsCallTranscriptQ2FY27_Signed.pdf",
+    "fingerprint": "5f55b8c85510db52ed6f0b16ef63f11cfd1f7c282e42aaa577e5cc6e6d6dfeb4"
+}
